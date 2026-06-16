@@ -1,0 +1,4 @@
+OVERVIEW:
+This project runs a python file which plays any music stored in the "songs" folder on a raspberry pi where it will then spin up a stepper motor to simulate playing a vinyl of your choice along with top down LED strip and a small screen to display volume and current song playing. Physical buttons are also found on the side of the case used for control. The code does open a web server on your network if the raspberry is connected to WIFI which allows you to control it from anywhere and displays its local IP by default 
+(WARNING This project is no where near optimised or the most cost effective/ simple in any way possible it is one of my first ever projects made a while ago and I don't currently have the time to fix issues due to working on other things currently meaning it is quite poor quality and has been uploaded for reference/CV/Archive purposes.)
+
